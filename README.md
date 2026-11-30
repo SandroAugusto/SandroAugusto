@@ -12,6 +12,7 @@ I write about questions I can test, and keep the code, the data and the results 
 
 - **[semantic-cache-false-hits](https://github.com/SandroAugusto/semantic-cache-false-hits)**: how often does a semantic cache serve the answer to a different question? In three embedding models, questions that differ in one detail score closer than true paraphrases, and neither an LLM judge nor a cross-encoder escapes the trade-off on real questions. [Article](https://sandroaugusto.dev/writing/semantic-cache-false-hits/)
 - **[liquidity-pool-analyzer](https://github.com/SandroAugusto/liquidity-pool-analyzer)**: the textbook formula for how long a price stays in a range, tested on two years of public prices. A large part of the error I first saw came from how I was measuring. [Article](https://sandroaugusto.dev/writing/time-in-range/)
+- **[idempotency-under-failure](https://github.com/SandroAugusto/idempotency-under-failure)**: how many double charges does each idempotency design let through? Seven designs against a fake payment provider on Postgres, under injected crashes, slow providers and client retries. In progress: the first results are in the repository, the article is not written yet.
 - **[mcp-agent-runtime](https://github.com/SandroAugusto/mcp-agent-runtime)**: a study project, an agent runtime over MCP on Cloudflare Workers with two tools, `search` and `execute`.
 
 ### How I work
